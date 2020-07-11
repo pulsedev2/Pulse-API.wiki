@@ -5,7 +5,7 @@ If you have some notices about it you can contact the author on discord at Niout
 This api has been created in order to facilitate the creation of minecraft plugin.
 ***
 ## Table of contents
-* [Intro](https://github.com/pulsedev2/Pulse-API/wiki/_new#intro)
+* [Intro](https://github.com/pulsedev2/Pulse-API/wiki#intro)
 
 ## Data Management
 ### SQL Connection
