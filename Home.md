@@ -21,3 +21,5 @@ With this SQL connection, you can do some actions:
   1. First, you must initiate a new SQLManager : `SQLManager sqlManager = new SQLManager(sql)`
   2. Second, you can get string or integer or all other object: `sqlManager.getString("TABLE-NAME", "VALUE-NAME", "VALUE", "COLUMN-NAME")`; `sqlManager.getInt("TABLE-NAME", "VALUE-NAME", "VALUE", "COLUMN-NAME")`; `sqlManager.get("TABLE-NAME", "VALUE-NAME", "VALUE", "COLUMN-NAME")`
   3. And finally, you can insert values : `sqlManager.insert("TABLE-NAME", LIST_OF_VALUE_NAMES, LIST_OF_VALUES)`
+### Redis Connection
+**[THIS SECTION IS NOT COMPLETLY FINISH, THE DOCUMENTATION WILL BE ADD LATER SORRY]**
